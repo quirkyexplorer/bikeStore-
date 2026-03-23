@@ -9,7 +9,6 @@ public class AboutController {
 
     @GetMapping("/about")
     public String about(Model theModel) {
-        theModel.addAttribute("message", "This is the about page");
         return "about";
     }
 }
