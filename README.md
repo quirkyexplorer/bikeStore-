@@ -12,9 +12,80 @@ added the following line to the header tag in line 18, file -> mainscreen.html.
 
 ``` <h1>Shop Daniel's Shop</h1>```\
 
-##   Add an “About” page to the application to describe your chosen customer’s company to web viewers and include navigation to and from the “About” page and the main screen.
+##  Part D  Add an “About” page to the application to describe your chosen customer’s company to web viewers and include navigation to and from the “About” page and the main screen.
 
 added about.html file to the project.  creatd lines 1 - 54.  
 added AboutController.java file to the project, line 1 - 15.
 
-### pard D
+### part E
+
+modified BootStrapData.java file to include the following lines 43 - 83:
+```
+if (partRepository.count()==0) {
+InhousePart i= new InhousePart();
+i.setPartId(100);
+i.setPrice(35.00);
+i.setName("premium bike headlamp");
+i.setInv(5);
+partRepository.save(i);
+
+            InhousePart i2= new InhousePart();
+            i2.setPartId(101);
+            i2.setPrice(35.00);
+            i2.setName("Premium bike seat");
+            i2.setInv(3);
+            partRepository.save(i2);
+
+            InhousePart i3= new InhousePart();
+            i3.setPartId(102);
+            i3.setPrice(65.00);
+            i3.setName("premium bike wheels");
+            i3.setInv(6);
+            partRepository.save(i3);
+        }
+
+        if (outsourcedPartRepository.count()==0) {
+
+            OutsourcedPart o= new OutsourcedPart();
+            o.setCompanyName("Trek");
+            o.setName("bike helmet");
+            o.setInv(5);
+            o.setPrice(20.0);
+
+            outsourcedPartRepository.save(o);
+
+            OutsourcedPart o2 = new OutsourcedPart();
+            o2.setCompanyName("Trek");
+            o2.setName("premium bike braking system");
+            o2.setInv(5);
+            o2.setPrice(200.00);
+
+            outsourcedPartRepository.save(o2);
+        }
+```
+
+and line 118 - 129
+
+``` 
+            if ( productRepository.count()==0) {
+            Product bike1= new Product("Cannondale",100.0,15);
+            Product bike2= new Product("Trek",100.0,15);
+            Product bike3= new Product("Huffy",300.0,15);
+            Product bike4= new Product("BMX",100.0,15);
+            Product bike5= new Product("KTM",100.0,15);
+            productRepository.save(bike1);
+            productRepository.save(bike2);
+            productRepository.save(bike3);
+            productRepository.save(bike4);
+            productRepository.save(bike5);
+        }
+```
+### part F
+
+modified mainscreen.html
+    added lines 51 - 52 
+to add the buy now button for the parts
+    and added lines 89 - 90
+to add the buy now button for the products
+
+

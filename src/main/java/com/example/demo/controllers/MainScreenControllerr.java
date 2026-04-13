@@ -46,6 +46,8 @@ public class MainScreenControllerr {
         List<Product> productList=productService.listAll(productkeyword);
         theModel.addAttribute("products", productList);
         theModel.addAttribute("productkeyword",productkeyword);
+
+
         return "mainscreen";
     }
 }
