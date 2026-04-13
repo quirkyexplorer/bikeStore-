@@ -82,10 +82,22 @@ and line 118 - 129
 ```
 ### part F
 
+prompt:  Add a “Buy Now” button to your product list. Your “Buy Now” button must meet each of the following parameters:
+The “Buy Now” button must be next to the buttons that update and delete products.
+
 modified mainscreen.html
-    added lines 51 - 52 
-to add the buy now button for the parts
-    and added lines 89 - 90
-to add the buy now button for the products
+    added lines 87
+
+Prompt: The button should decrement the inventory of that product by one. It should not affect the inventory of any of the associated parts. 
+    created file BuyProductController.java
+    added lines 1- 49
+    line 42 dec the inventory of the product by one.
+    line 43 save the product.
+
+Prompt: Display a message that indicates the success or failure of a purchase.
+    added line 34 - 37 returns the failure page 
+    creatd Failure.html file
+    lines 1 - 18 displays the failure message.
+    
 
 

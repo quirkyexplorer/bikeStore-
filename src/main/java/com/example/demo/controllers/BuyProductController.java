@@ -44,8 +44,5 @@ public class BuyProductController {
 
             return "Success";
         }
-
-
     }
-
 }
