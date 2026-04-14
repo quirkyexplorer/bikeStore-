@@ -35,7 +35,6 @@ public class AddInhousePartController{
         theModel.addAttribute("inhousepart",inhousepart);
         return "InhousePartForm";
     }
-
     @PostMapping("/showFormAddInPart")
     public String submitForm(@Valid @ModelAttribute("inhousepart") InhousePart part, BindingResult theBindingResult, Model theModel){
         theModel.addAttribute("inhousepart",part);
@@ -47,8 +46,6 @@ public class AddInhousePartController{
         InhousePart ip=repo.findById((int)part.getId());
         if(ip!=null)part.setProducts(ip.getProducts());
             repo.save(part);
-
         return "confirmationaddpart";}
     }
-
 }

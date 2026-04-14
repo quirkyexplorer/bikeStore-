@@ -46,6 +46,8 @@ public class BootStrapData implements CommandLineRunner {
             i.setPrice(35.00);
             i.setName("premium bike headlamp");
             i.setInv(5);
+            i.setMinInv(1);
+            i.setMaxInv(10);
             partRepository.save(i);
 
             InhousePart i2= new InhousePart();
@@ -53,6 +55,8 @@ public class BootStrapData implements CommandLineRunner {
             i2.setPrice(35.00);
             i2.setName("Premium bike seat");
             i2.setInv(3);
+            i2.setMinInv(1);
+            i2.setMaxInv(10);
             partRepository.save(i2);
 
             InhousePart i3= new InhousePart();
@@ -60,6 +64,8 @@ public class BootStrapData implements CommandLineRunner {
             i3.setPrice(65.00);
             i3.setName("premium bike wheels");
             i3.setInv(6);
+            i3.setMinInv(1);
+            i3.setMaxInv(10);
             partRepository.save(i3);
         }
 
@@ -70,7 +76,8 @@ public class BootStrapData implements CommandLineRunner {
             o.setName("bike helmet");
             o.setInv(5);
             o.setPrice(20.0);
-
+            o.setMinInv(1);
+            o.setMaxInv(10);
             outsourcedPartRepository.save(o);
 
             OutsourcedPart o2 = new OutsourcedPart();
@@ -78,7 +85,8 @@ public class BootStrapData implements CommandLineRunner {
             o2.setName("premium bike braking system");
             o2.setInv(5);
             o2.setPrice(200.00);
-
+            o2.setMinInv(1);
+            o2.setMaxInv(10);
             outsourcedPartRepository.save(o2);
         }
 

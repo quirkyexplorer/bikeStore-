@@ -99,5 +99,44 @@ Prompt: Display a message that indicates the success or failure of a purchase.
     creatd Failure.html file
     lines 1 - 18 displays the failure message.
     
+### part G 
+ 
+Prompt: Modify the parts to track maximum and minimum inventory by doing the following:
+
+    Prompt: Add additional fields to the part entity for maximum and minimum inventory.
+        modified Part.java 
+            added lines 34 - 39, 48, 52, 53, 56, 61, 62, 105 - 112
+
+    Prompt: Modify the sample inventory to include the maximum and minimum fields.
+        modified BootStrapData.java file
+            added lines 49, 50, 58, 59, 67, 68, 79, 80, 88, 89. 
+
+    Prompt: Add to the InhousePartForm and OutsourcedPartForm forms additional text inputs for the inventory so the user can set the maximum and minimum values.
+        modified InhousePartForm.html
+            added lines 26 - 38
+        
+        modified OutsourcedPartForm.java  
+            added lines 27 - 39
+
+        modified mainscreen.html
+            added lines 40 - 41, 51 -52
+
+    Prompt: Rename the file the persistent storage is saved to.
+        modified application.properties file
+            modified line 6 changed the last number of file
+            
+    
+    Prompt: Modify the code to enforce that the inventory is between or at the minimum and maximum value.
+        modified
+
+        created ValidInventory.java  file 
+            added lines 1 - 24 
+
+        created InventoryValidator.java
+            added lines 1 - 45 
 
 
+### part 7 
+
+
+    
