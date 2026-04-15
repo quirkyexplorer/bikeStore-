@@ -124,10 +124,8 @@ Prompt: Modify the parts to track maximum and minimum inventory by doing the fol
     Prompt: Rename the file the persistent storage is saved to.
         modified application.properties file
             modified line 6 changed the last number of file
-            
-    
+
     Prompt: Modify the code to enforce that the inventory is between or at the minimum and maximum value.
-        modified
 
         created ValidInventory.java  file 
             added lines 1 - 24 
@@ -136,7 +134,27 @@ Prompt: Modify the parts to track maximum and minimum inventory by doing the fol
             added lines 1 - 45 
 
 
-### part 7 
+### part H 
 
 
-    
+    Prompt Add validation for between or at the maximum and minimum fields. The validation must include the following:
+        Prompt: Display error messages for low inventory when adding and updating parts if the inventory is less than the minimum number of parts.
+
+            modified InhousePartForm.html
+                added lines 26 - 38
+            
+            modified OutsourcedPartForm.java  
+                added lines 27 - 39
+        
+        Display error messages for low inventory when adding and updating products lowers the part inventory below the minimum.
+            created Out-of-parts-error.html lines 1 - 12
+                modified AddProductController lines 83 - 89
+
+        Display error messages when adding and updating parts if the inventory is greater than the maximum.
+            
+            modified InhousePartForm.html
+                added lines 26 - 38
+            
+            modified OutsourcedPartForm.java  
+                added lines 27 - 39
+        

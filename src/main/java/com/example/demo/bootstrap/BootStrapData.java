@@ -112,7 +112,7 @@ public class BootStrapData implements CommandLineRunner {
 
         List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
         for(OutsourcedPart part:outsourcedParts){
-            System.out.println(part.getName()+" "+part.getCompanyName());
+            //System.out.println(part.getName()+" "+part.getCompanyName());
         }
 
         /*
@@ -138,11 +138,11 @@ public class BootStrapData implements CommandLineRunner {
 
 
 
-        System.out.println("Started in Bootstrap");
-        System.out.println("Number of Products"+productRepository.count());
-        System.out.println(productRepository.findAll());
-        System.out.println("Number of Parts"+partRepository.count());
-        System.out.println(partRepository.findAll());
+//        System.out.println("Started in Bootstrap");
+//        System.out.println("Number of Products"+productRepository.count());
+//        System.out.println(productRepository.findAll());
+//        System.out.println("Number of Parts"+partRepository.count());
+//        System.out.println(partRepository.findAll());
 
     }
 }

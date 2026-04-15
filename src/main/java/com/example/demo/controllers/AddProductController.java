@@ -63,7 +63,7 @@ public class AddProductController {
             theModel.addAttribute("parts", partService.findAll());
             List<Part>availParts=new ArrayList<>();
             for(Part p: partService.findAll()){
-                if(!product2.getParts().contains(p))availParts.add(p);
+                if(!product2.getParts().contains(p))  availParts.add(p);
             }
             theModel.addAttribute("availparts",availParts);
             theModel.addAttribute("assparts",product2.getParts());
@@ -77,10 +77,16 @@ public class AddProductController {
             if(product.getId()!=0) {
                 Product product2 = repo.findById((int) product.getId());
                 PartService partService1 = context.getBean(PartServiceImpl.class);
-                if(product.getInv()- product2.getInv()>0) {
+                if(product.getInv() - product2.getInv()>0) {
                     for (Part p : product2.getParts()) {
                         int inv = p.getInv();
-                        p.setInv(inv - (product.getInv() - product2.getInv()));
+                        int newInventory = inv - (product.getInv() - product2.getInv());
+                        if ( newInventory < p.getMinInv()) {
+                            return "Out-of-parts-error";
+                        }
+                        else {
+                            p.setInv(newInventory);
+                        }
                         partService1.save(p);
                     }
                 }

@@ -101,6 +101,7 @@ class PartTest {
         assertEquals(inv,partOut.getInv());
     }
 
+
     @Test
     void getProducts() {
         Product product1= new Product();
