@@ -157,4 +157,18 @@ Prompt: Modify the parts to track maximum and minimum inventory by doing the fol
             
             modified OutsourcedPartForm.java  
                 added lines 27 - 39
+
+### Part I
+    prompt:  Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package.
+
+        modified PartTest.java 
+            added lines 104 - 138
+
+### Part J 
+    Prompt: Remove the class files for any unused validators in order to clean your code.
+            no files modified.
+
+### Part k
+    Promp: Demonstrate professional communication in the content and presentation of your submission.
+        revision of code 
         

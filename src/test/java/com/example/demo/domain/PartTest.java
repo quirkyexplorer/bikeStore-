@@ -101,6 +101,41 @@ class PartTest {
         assertEquals(inv,partOut.getInv());
     }
 
+    @Test
+    void setMaxInv() {
+        int inv=10;
+        partIn.setMaxInv(inv);
+        assertEquals(inv,partIn.getMaxInv());
+        partOut.setMaxInv(inv);
+        assertEquals(inv,partOut.getMaxInv());
+    }
+
+    @Test
+    void getMaxInv () {
+        int inv=10;
+        partIn.setMaxInv(inv);
+        assertEquals(inv,partIn.getMaxInv());
+        partOut.setMaxInv(inv);
+        assertEquals(inv,partOut.getMaxInv());
+    }
+
+    @Test
+    void setMinInv() {
+        int inv=10;
+        partIn.setMinInv(inv);
+        assertEquals(inv,partIn.getMinInv());
+        partOut.setMinInv(inv);
+        assertEquals(inv,partOut.getMinInv());
+    }
+
+    @Test
+    void getMinInv() {
+        int inv=10;
+        partIn.setMinInv(inv);
+        assertEquals(inv,partIn.getMinInv());
+        partOut.setMinInv(inv);
+        assertEquals(inv,partOut.getMinInv());
+    }
 
     @Test
     void getProducts() {
