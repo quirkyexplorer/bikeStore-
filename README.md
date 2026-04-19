@@ -85,8 +85,8 @@ and line 118 - 129
 prompt:  Add a “Buy Now” button to your product list. Your “Buy Now” button must meet each of the following parameters:
 The “Buy Now” button must be next to the buttons that update and delete products.
 
-modified mainscreen.html
-    added lines 87
+    modified mainscreen.html
+        added lines 87
 
 Prompt: The button should decrement the inventory of that product by one. It should not affect the inventory of any of the associated parts. 
     created file BuyProductController.java
@@ -166,9 +166,9 @@ Prompt: Modify the parts to track maximum and minimum inventory by doing the fol
 
 ### Part J 
     Prompt: Remove the class files for any unused validators in order to clean your code.
-            no files modified.
+            deleted DeletePartValidator.java 
 
 ### Part k
     Promp: Demonstrate professional communication in the content and presentation of your submission.
-        revision of code 
+            revision of code 
         
